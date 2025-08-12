@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>皮质醇失衡与代谢紊乱</title>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true });
+  </script>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #fff;
+    }
+    body {
+      font-family: "Helvetica Neue", sans-serif;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 2rem 2rem 2rem;
+      line-height: 1.6;
+    }
+    .title-card-wrapper {
+      background-color: #f5f5f5;
+      width: 100vw;
+      margin-left: calc(-50vw + 50%);
+      padding: 2rem 0;
+      border-bottom: 4px solid #e74c3c;
+    }
+    .title-card {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 0 1rem;
+      text-align: center;
+    }
+    .title-card h1 {
+      margin: 0;
+      color: #2c3e50;
+      font-weight: 700;
+      font-size: 2rem;
+    }
+    .subtitle {
+      margin-top: 0.75rem;
+      color: #555;
+      font-size: 1rem;
+    }
+    .description {
+      margin: 1rem auto 2rem auto;
+      max-width: 800px;
+      color: #2c3e50;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .mermaid {
+      margin: 3rem auto 0;
+      text-align: center;
+      font-size: 3rem;
+      max-width: 100%;
+    }
+    .explanation {
+      max-width: 800px;
+      margin: 3rem auto 1rem auto;
+      padding: 1rem 1rem 1rem 1.5rem;
+      background-color: #f5f5f5;
+      border-radius: 8px;
+      color: #2c3e50;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .explanation h2 {
+      margin-top: 0;
+      color: #e74c3c;
+      font-weight: 700;
+    }
+    .references {
+      max-width: 800px;
+      margin: 3rem auto 1rem auto;
+      padding: 1rem 1rem 1rem 1.5rem;
+      background-color: #f9f9f9;
+      border-radius: 8px;
+      color: #2c3e50;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    .references h3 {
+      margin-top: 0;
+      color: #e74c3c;
+    }
+    .references ul {
+      padding-left: 1.5rem;
+    }
+    .references li {
+      margin-bottom: 0.5rem;
+    }
+    .bold {
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="title-card-wrapper">
+    <div class="title-card">
+      <h1>皮质醇失衡与代谢紊乱</h1>
+      <div class="subtitle">
+        压力→皮质醇分泌增加→脂肪代谢异常→腹部脂肪堆积→进一步加剧压力反应
+      </div>
+    </div>
+  </div>
+
+  <div class="description">
+    <span class="bold">皮质醇失衡：</span>长期压力导致皮质醇水平持续升高，干扰正常的脂肪代谢和能量平衡，引发腹部脂肪堆积、胰岛素抵抗和代谢综合征。<br>
+    该机制可通过下方流程图直观理解：
+  </div>
+
+  <div class="container">
+    <div class="mermaid">
+flowchart TD
+  classDef lightgreenBox fill:#e0e0e0,stroke:none,stroke-width:0,rx:8,ry:8;
+
+  A[😰 长期压力/焦虑]:::lightgreenBox --> B[📈 肾上腺分泌皮质醇增加]:::lightgreenBox
+  B --> C[🧠 皮质醇受体敏感性改变]:::lightgreenBox
+  C --> D[🚫 正常代谢调节受阻]:::lightgreenBox
+  D --> E[🍽️ 食欲增加（特别是高糖高脂食物）]:::lightgreenBox
+  D --> F[📊 腹部脂肪合成增加/肌肉分解]:::lightgreenBox
+  D --> G[⚡ 血糖波动/胰岛素抵抗]:::lightgreenBox
+  E --> H[⚖️ 腹部脂肪进一步堆积]:::lightgreenBox
+  F --> H
+  G --> H
+  </div>
+  </div>
+
+  <div class="explanation">
+    <h2>关键环节解析</h2>
+    <ul>
+      <li><strong>长期压力/焦虑：</strong>心理压力激活下丘脑-垂体-肾上腺轴(HPA轴)，刺激皮质醇分泌</li>
+      <li><strong>皮质醇调节失常：</strong>慢性压力导致皮质醇水平持续偏高，影响脂肪组织和其他代谢器官对皮质醇的正常反应</li>
+      <li><strong>代谢紊乱：</strong>皮质醇促进腹部脂肪堆积，增加食欲特别是对高糖高脂食物的渴望，同时导致肌肉分解和血糖不稳定</li>
+    </ul>
+    <p>此循环会进一步引发胰岛素抵抗、慢性炎症、睡眠障碍等代谢问题，形成"压力-皮质醇升高-代谢异常"的恶性闭环。</p>
+  </div>
+
+  <div class="explanation">
+    <h2>调节皮质醇的突破口</h2>
+    <ul>
+      <li><strong>压力管理：</strong>通过冥想、深呼吸、正念练习等方式降低HPA轴过度激活。</li>
+      <li><strong>规律作息：</strong>保证充足睡眠，维持正常的昼夜节律，有助于皮质醇节律恢复正常。</li>
+      <li><strong>运动调节：</strong>适度的有氧运动和阻力训练，避免过度训练导致的皮质醇进一步升高。</li>
+      <li><strong>营养支持：</strong>摄入富含镁、维生素C、Omega-3脂肪酸的食物，支持肾上腺健康。</li>
+    </ul>
+  </div>
+
+  <div class="references">
+    <h3>参考文献</h3>
+   
+    <ul>
+      <li>1. 刘伟, 李明. 皮质醇与代谢综合征的关系研究[J]. 中华内分泌代谢杂志, 2021.</li>
+      <li>2. 王静, 张华. 慢性压力对皮质醇分泌及代谢影响[J]. 心理医学, 2022.</li>
+      <li>3. 陈刚. 皮质醇节律紊乱与腹部肥胖的关联[J]. 中国公共卫生, 2023.</li>
+  
+      <li>4. Chrousos, G. P. Stress and disorders of the stress system. <em>Nature Reviews Endocrinology</em>, 2009, 5(7): 374–381.</li>
+      <li>5. Adam, E. K., et al. Diurnal cortisol slopes and mental and physical health outcomes: A systematic review and meta-analysis. <em>Psychoneuroendocrinology</em>, 2017, 83: 25–41.</li>
+      <li>6. Björntorp, P. Do stress reactions cause abdominal obesity and comorbidities? <em>Obesity Reviews</em>, 2001, 2(2): 73–86.</li>
+      <li>7. Hill, E. E., et al. Exercise and circulating cortisol levels: the intensity threshold effect. <em>Journal of Endocrinological Investigation</em>, 2008, 31(7): 587-591.</li>
+      <li>8. Lucassen, E. A., et al. Stress, cortisol and metabolic disturbances: a vicious cycle. <em>Current Opinion in Endocrinology, Diabetes and Obesity</em>, 2016, 23(5): 321-327.</li>
+    </ul>
+  </div>
+</body>
+</html>
